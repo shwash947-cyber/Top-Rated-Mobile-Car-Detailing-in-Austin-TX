@@ -1,0 +1,34 @@
+# SHWASH: Top-Rated Mobile Car Detailing in Austin, TX
+
+Single-page SEO landing site for **https://www.shwash.co/**.
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | The full page: luxury dark-navy and champagne-gold theme, animated hero, 1,400+ words of semantic content, responsive images |
+| `robots.txt` | Allows all crawlers and points to the sitemap |
+| `sitemap.xml` | Lists the homepage for search engines |
+| `README.md` | This file |
+
+## SEO setup
+
+- **Page title / H1:** Top-Rated Mobile Car Detailing in Austin, TX
+- **Target keyword:** `top rated car wash austin`, used in the title, meta description, H2 headings, body copy, image ALT text, FAQ and structured data
+- **Anchor text:** `Click Here`, placed once, in the second paragraph, linking to `https://www.shwash.co/austin-tx`. The link appears nowhere else on the page
+- **Structure:** one H1, descriptive H2 sections, H3 subsections, an ordered process list, a comparison table and an FAQ
+- **Structured data:** `AutoWash` and `FAQPage` JSON-LD (no phone number, no fabricated ratings)
+- **Images:** 8 images, each with descriptive ALT text, explicit width and height, lazy loading below the fold and a fallback if a URL fails
+- **No phone number and no call button** anywhere on the page
+
+## Deploy
+
+1. Upload `index.html`, `robots.txt` and `sitemap.xml` to the root of your domain so they load at `/`, `/robots.txt` and `/sitemap.xml`.
+2. Submit `https://www.shwash.co/sitemap.xml` in Google Search Console.
+3. Test the page with PageSpeed Insights and the Rich Results Test.
+
+## Before you publish
+
+- Open the page once online and confirm every image loads. Image URLs are from Unsplash; swap any that do not show the subject you want.
+- Review the service list, the neighborhoods mentioned and the FAQ answers (for example how often to detail) so they match what SHWASH actually offers.
+- If you want the Austin page in the sitemap too, add a second `<url>` entry for it.
